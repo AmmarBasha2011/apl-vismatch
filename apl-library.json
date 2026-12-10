@@ -3,7 +3,7 @@
  "package": "vismatch",
  "version": "1.0.0",
  "title": "مكتبة vismatch للغة APL",
- "description": "مكتبة vismatch للغة APL. كلمات عربية للغة APL تلف حزمة vismatch.",
+ "description": "اختبار نماذج مطابقة الصور وتطبيقها بأسماء عربية: المطابقات والتحويل.",
  "entry": "vismatch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
