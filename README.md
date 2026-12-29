@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة vismatch للغة APL
 
 مكتبة vismatch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vismatch`.
